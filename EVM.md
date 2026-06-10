@@ -58,14 +58,14 @@ A continuación, se disponen los espacios correspondientes para anexar los diagr
 Muestra la trayectoria acumulada de los costos planificados, el valor real ganado por el software completado y los recursos devengados. Nota la cercanía entre la curva del AC y la del EV, reflejando la alta eficiencia en costo (CPI=0.99), mientras la brecha con el PV expone el atraso técnico.
 
 <p align="center">
-  <img src="TU_URL_DE_GITHUB_AQUI/curva_s.png" alt="Gráfica Curva S" width="85%" />
+<img width="1222" height="628" alt="image" src="https://github.com/user-attachments/assets/32a5fb8b-1d7a-4ff7-b462-2845d945ec43" />
 </p>
 
 ### Gráfica 2: Burnup Chart (EV Acumulado vs. PV Acumulado + BAC)
 Ilustra la velocidad de entrega del equipo aproximándose hacia el techo del alcance técnico determinado por la meta fija del BAC ($9,254.00). La meseta final en el EV visibiliza las Historias 15 y 16 que quedaron en progreso.
 
 <p align="center">
-  <img src="TU_URL_DE_GITHUB_AQUI/burnup.png" alt="Gráfica Burnup" width="85%" />
+<img width="1222" height="1054" alt="image" src="https://github.com/user-attachments/assets/9bd2cd91-deed-45a3-b371-c1144b605e86" />
 </p>
 
 
