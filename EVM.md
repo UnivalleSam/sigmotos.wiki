@@ -10,24 +10,23 @@ A continuación se presenta el desglose de los entregables desarrollados durante
 
 | ID | Entregable / Historia de Usuario | Responsable | Estado | BAC ($) | PV ($) | EV ($) | AC ($) |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **1** | Creacion Login - SignUp | Joseph David Herrera Libreros | H | 640.00 | 640.00 | 640.00 | 600.00 |
-| **2** | Consultar estado de mantenimiento de la motocicleta | Joseph David Herrera Libreros | H | 320.00 | 320.00 | 320.00 | 288.00 |
-| **3** | Registrar el ingreso de una motocicleta al taller | Juan David Cuellar López | H | 810.00 | 810.00 | 810.00 | 720.00 |
-| **4** | Registrar repuestos o autopartes | Andres | H | 540.00 | 540.00 | 540.00 | 540.00 |
-| **5** | Visualizar inventario de repuestos | Andres | H | 450.00 | 450.00 | 450.00 | 360.00 |
-| **6** | Crear alertas de stock mínimo | Andres | H | 540.00 | 540.00 | 540.00 | 450.00 |
-| **7** | Actualizar stock manualmente | Andres | H | 450.00 | 450.00 | 450.00 | 360.00 |
-| **8** | Generar reportes básicos de ventas/servicios | Joseph David Herrera Libreros | H | 480.00 | 480.00 | 480.00 | 384.00 |
-| **9** | Consultar historial de servicios por motocicleta | Joseph David Herrera Libreros | H | 450.00 | 450.00 | 450.00 | 432.00 |
-| **10** | Registrar mecánicos asignados al taller | Juan David Cuellar López | H | 540.00 | 540.00 | 540.00 | 495.00 |
-| **11** | Registrar servicios prestados (mano de obra) | Juan David Cuellar López | H | 675.00 | 675.00 | 675.00 | 585.00 |
-| **12** | Crear una orden de trabajo básica a partir del ingreso | Samuel Escobar Rivera | H | 640.00 | 640.00 | 640.00 | 600.00 |
-| **13** | Registrar abonos o pagos parciales a la orden | Juan David Cuellar López | H | 643.00 | 643.00 | 643.00 | 510.00 |
-| **14** | Pulir sistema de agendar/reservar mantenimiento o citas | Juan David Perez Valencia | H | 1,075.00 | 1,075.00 | 1,075.00 | 1,072.00 |
-| **15** | Asignación de Responsables | Juan David Perez Valencia | EP | 340.00 | 340.00 | 0.00 | 170.00 |
-| **16** | Gestión de Estados de la Orden | Samuel Escobar Rivera | EP | 516.00 | 516.00 | 0.00 | 215.00 |
+| **1.0** | Creacion Login - SignUp | Joseph David Herrera Libreros | H | 640.00 | 640.00 | 640.00 | 600.00 |
+| **2.0** | Consultar estado de mantenimiento de la motocicleta | Joseph David Herrera Libreros | H | 320.00 | 320.00 | 320.00 | 288.00 |
+| **3.0** | Registrar el ingreso de una motocicleta al taller | Juan David Cuellar López | H | 810.00 | 810.00 | 810.00 | 720.00 |
+| **4.0** | Registrar motocicletas asociadas a clientes | Samuel Escobar Rivera | H | 544.00 | 544.00 | 544.00 | 476.00 |
+| **5.0** | Creacion pagina principal | César David Peñaranda Melo | H | 368.00 | 368.00 | 368.00 | 299.00 |
+| **6.0** | Dashboard de gestion para administradores | Joseph David Herrera Libreros | H | 1,080.00 | 1,080.00 | 1,080.00 | 990.00 |
+| **7.0** | Implementación de Entidad, Repositorio y CRUD de Vehículos | Jhonatan Andrés Diosa Garzón | H | 936.00 | 936.00 | 936.00 | 884.00 |
+| **8.0** | Servicio de consulta por placa para flujo de ingreso automatizado(OCR) | Jhonatan Andrés Diosa Garzón | H | 1,080.00 | 1,080.00 | 1,080.00 | 990.00 |
+| **9.0** | Gestión de empleados (Solo admin) | César David Peñaranda Melo | H | 700.00 | 700.00 | 700.00 | 600.00 |
+| **10.0** | Creacion de usuario (Solo admin) | Joseph David Herrera Libreros | H | 408.00 | 408.00 | 408.00 | 374.00 |
+| **11.0** | Creacion de dashboard para gestionar todas las motocicletas registradas para cita | César David Peñaranda Melo | H | 600.00 | 600.00 | 600.00 | 570.00 |
+| **12.0** | Crear una orden de trabajo básica a partir del ingreso | Juan David Cuellar López | EP | 360.00 | 360.00 | 0.00 | 180.00 |
+| **14.0** | Pulir sistema de agendar/reservar mantenimiento o citas | Joseph David Herrera Libreros | EP | 552.00 | 552.00 | 0.00 | 230.00 |
+| **15.0** | Asignación de Responsables | Juan David Perez Valencia | EP | 340.00 | 340.00 | 0.00 | 170.00 |
+| **16.0** | Gestión de Estados de la Orden | Samuel Escobar Rivera | EP | 516.00 | 516.00 | 0.00 | 215.00 |
 
-*Nota sobre estados: H = Hecho (100% completado e ítems del DoD validados) \| EP = En Progreso (Avance parcial, EV = $0 bajo regla 0/100).*
+*Nota sobre estados: H = Hecho (100% completado e ítems del DoD validados) \| EP = En Progreso (Avance parcial, EV = $0 bajo regla de crédito 0/100).*
 
 ---
 
@@ -50,7 +49,7 @@ Los siguientes indicadores clave resumen el rendimiento consolidado del equipo a
 
 ---
 
-## 3. Gráficas de Control y Tendencia del Sprint 1
+## 3. Gráficas de Control dressed y Tendencia del Sprint 1
 
 A continuación, se presentan los diagramas visuales de seguimiento continuo generados a partir de los datos de control consolidados del proyecto:
 
@@ -58,14 +57,14 @@ A continuación, se presentan los diagramas visuales de seguimiento continuo gen
 Muestra la trayectoria acumulada de los costos planificados, el valor real ganado por el software completado y los recursos devengados. Nota la cercanía entre la curva del AC y la del EV, reflejando la alta eficiencia en costo (CPI=0.99), mientras la brecha con el PV expone el atraso técnico.
 
 <p align="center">
-  <img width="85%" alt="Gráfica Curva S - Sprint 1" src="https://github.com/user-attachments/assets/32a5fb8b-1d7a-4ff7-b462-2845d945ec43" />
+  <img width="1222" height="628" alt="Gráfica Curva S - Sprint 1" src="https://github.com/user-attachments/assets/32a5fb8b-1d7a-4ff7-b462-2845d945ec43" />
 </p>
 
 ### Gráfica 2: Burnup Chart (EV Acumulado vs. PV Acumulado + BAC)
-Ilustra la velocidad de entrega del equipo aproximándose hacia el techo del alcance técnico determinado por la meta fija del BAC ($9,254.00). La meseta final en el EV visibiliza las Historias 15 y 16 que quedaron en progreso.
+Ilustra la velocidad de entrega del equipo aproximándose hacia el techo del alcance técnico determinado por la meta fija del BAC ($9,254.00). La meseta final en el EV visibiliza las Historias 12, 14, 15 y 16 que quedaron en progreso.
 
 <p align="center">
-  <img width="85%" alt="Gráfica Burnup Chart - Sprint 1" src="https://github.com/user-attachments/assets/9bd2cd91-deed-45a3-b371-c1144b605e86" />
+  <img width="1222" height="1054" alt="Gráfica Burnup Chart - Sprint 1" src="https://github.com/user-attachments/assets/9bd2cd91-deed-45a3-b371-c1144b605e86" />
 </p>
 
 # Control de Gestión del Valor Ganado (EVM) - Sprint 2
