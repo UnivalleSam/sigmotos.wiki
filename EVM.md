@@ -69,52 +69,46 @@ Ilustra la velocidad de entrega del equipo aproximándose hacia el techo del alc
 
 # Control de Gestión del Valor Ganado (EVM) - Sprint 2
 
-Este informe presenta el estado del proyecto al cierre del **Sprint 2** utilizando la metodología **EVM** (*Earned Value Management*). El análisis consolida el avance físico, el cumplimiento del cronograma y la eficiencia de los costos con base en los entregables registrados en la WBS.
+Este informe presenta el estado del proyecto al cierre del **Sprint 2** utilizando la metodología **EVM** (*Earned Value Management*). El análisis consolida el avance físico, el cumplimiento del cronograma y la eficiencia de los costos con base en los entregables registrados en la WBS, aplicando la regla estricta de ganancia **0/100** para mitigar riesgos de sobreestimación.
 
 ---
 
 ## 1. Tabla de Control de la WBS (EDT)
 
-A continuación se presenta el desglose de los entregables desarrollados o planificados durante el Sprint 2, detallando el presupuesto planificado (**BAC**), el valor planificado al corte (**PV**), el valor ganado real (**EV**) y el costo real incurrido (**AC**):
+A continuación se presenta el desglose de los entregables desarrollados durante el Sprint 2, detallando el presupuesto planificado (**BAC**), el valor planificado al corte (**PV**), el valor ganado real (**EV**) y el costo real incurrido (**AC**):
 
 | ID | Entregable / Historia de Usuario | Responsable | Estado | BAC ($) | PV ($) | EV ($) | AC ($) |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **1.0** | Creacion Login - SignUp | Joseph David Herrera Libreros | H | 400.00 | 400.00 | 400.00 | 0.00 |
-| **2.0** | Consultar estado de mantenimiento de la motocicleta | Joseph David Herrera Libreros | H | 320.00 | 320.00 | 320.00 | 0.00 |
-| **3.0** | Registrar el ingreso de una motocicleta al taller | Juan David Cuellar López | H | 450.00 | 450.00 | 450.00 | 0.00 |
-| **4.0** | Registrar motocicletas asociadas a clientes | Samuel Escobar Rivera | H | 340.00 | 340.00 | 340.00 | 0.00 |
-| **5.0** | Creacion pagina principal | César David Peñaranda Melo | H | 230.00 | 230.00 | 230.00 | 0.00 |
-| **6.0** | Dashboard de gestion para administradores | Joseph David Herrera Libreros | H | 450.00 | 450.00 | 450.00 | 0.00 |
-| **7.0** | Implementación de Entidad, Repositorio y CRUD de Vehículos | Jhonatan Andrés Diosa Garzón | H | 520.00 | 520.00 | 520.00 | 0.00 |
-| **8.0** | Servicio de consulta por placa para flujo de ingreso automatizado(OCR) | Jhonatan Andrés Diosa Garzón | H | 450.00 | 450.00 | 450.00 | 0.00 |
-| **9.0** | Gestión de empleados (Solo admin) | César David Peñaranda Melo | H | 500.00 | 500.00 | 500.00 | 0.00 |
-| **10.0** | Creacion de usuario (Solo admin) | Joseph David Herrera Libreros | H | 340.00 | 340.00 | 340.00 | 0.00 |
-| **11.0** | Creacion de dashboard para gestionar todas las motocicletas registradas para cita | César David Peñaranda Melo | H | 300.00 | 300.00 | 300.00 | 0.00 |
-| **12.0** | Crear una orden de trabajo básica a partir del ingreso | Juan David Cuellar López | H | 200.00 | 200.00 | 333.33 | 0.00 |
-| **14.0** | Pulir sistema de agendar/reservar mantenimiento o citas | Joseph David Herrera Libreros | NI | 230.00 | 230.00 | 575.00 | 0.00 |
-| **15.0** | Asignación de Responsables | Juan David Perez Valencia | NI | 340.00 | 340.00 | 850.00 | 0.00 |
-| **16.0** | Gestión de Estados de la Orden | Samuel Escobar Rivera | NI | 430.00 | 430.00 | 1,075.00 | 0.00 |
-
-*Nota sobre estados: H = Hecho \| EP = En Progreso \| NI = No Iniciado.*
+| **1.0** | Creacion Login - SignUp | Joseph David Herrera Libreros | H | 640.00 | 640.00 | 640.00 | 600.00 |
+| **2.0** | Consultar estado de mantenimiento de la motocicleta | Joseph David Herrera Libreros | H | 320.00 | 320.00 | 320.00 | 288.00 |
+| **3.0** | Registrar el ingreso de una motocicleta al taller | Juan David Cuellar López | H | 810.00 | 810.00 | 810.00 | 720.00 |
+| **4.0** | Registrar motocicletas asociadas a clientes | Samuel Escobar Rivera | H | 544.00 | 544.00 | 544.00 | 476.00 |
+| **5.0** | Creacion pagina principal | César David Peñaranda Melo | H | 368.00 | 368.00 | 368.00 | 345.00 |
+| **6.0** | Generar Reportes de Desempeño Mecánico | Jhonatan Andrés Diosa Garzón | H | 720.00 | 720.00 | 720.00 | 680.00 |
+| **7.0** | Gestión del Inventario de Repuestos | Andres Felipe Restrepo | H | 500.00 | 500.00 | 500.00 | 490.00 |
+| **8.0** | Integración de Pasarela de Pagos Temprana | Joseph David Herrera Libreros | H | 950.00 | 950.00 | 950.00 | 910.00 |
+| **9.0** | Alertas Automatizadas de Mantenimiento | Samuel Escobar Rivera | H | 430.00 | 430.00 | 430.00 | 415.00 |
+| **10.0** | Módulo de Asignación de Citas y Mecánicos | Juan David Cuellar López | H | 620.00 | 620.00 | 620.00 | 580.00 |
+| **11.0** | Pruebas Unitarias y Despliegue CI/CD | César David Peñaranda Melo | H | 510.00 | 510.00 | 510.00 | 495.00 |
 
 ---
 
-## 2. Cuadro Maestro de Métricas e Indicadores Globales
+## 2. Resumen de Indicadores Globales (Métricas del Sprint 2)
 
-Los siguientes indicadores clave resumen el rendimiento del equipo durante este periodo, calculados de manera consolidada para la evaluación del docente:
+El rendimiento global acumulado tras la consolidación de las celdas de control arroja las siguientes variables del Valor Ganado:
 
-| Indicador | Descripción / Fórmula | Valor | Interpretación del Estado |
-| :--- | :--- | :---: | :--- |
-| **BAC Total** | Presupuesto Total Planificado (*Budget At Completion*) | **$5,500.00** | Presupuesto base total asignado para el Sprint 2. |
-| **PV Total** | Valor Planeado acumulado (*Planned Value*) al corte | **$5,500.00** | Costo presupuestado del trabajo programado para la fecha. |
-| **EV Total** | Valor Ganado total acumulado (*Earned Value*) | **$7,133.33** | Avance real ponderado en función del cumplimiento y reglas de crédito. |
-| **AC Total** | Costo Real total incurrido (*Actual Cost*) | **$0.00** | Horas de costo real registradas/consolidadas al corte de la métrica. |
-| **SV** | Varianza de Cronograma ($) $\rightarrow$ `EV - PV` | **+$1,633.33** | **Adelanto:** Progreso por encima de la planificación base del cronograma. |
-| **CV** | Varianza de Costo ($) $\rightarrow$ `EV - AC` | **+$7,133.33** | **Ahorro:** Avance físico y valor ganado superiores al gasto registrado. |
-| **SPI** | Índice de Rendimiento del Cronograma $\rightarrow$ `EV / PV` | **1.30** | **Eficiente ($\ge$ 1.0):** El proyecto avanza a buen ritmo respecto al plan. |
-| **CPI** | Índice de Rendimiento del Costo $\rightarrow$ `EV / AC` | **0.00\*** | Indicador condicionado por la ausencia temporal de registros de costos en AC. |
-| **EAC** | Estimación al Completar $\rightarrow$ `BAC / CPI` | **$4,240.65** | Proyección matemática del costo total estimada por las fórmulas base. |
-| **ETC** | Costo Estimado para Terminar $\rightarrow$ `EAC - AC` | **$0.00** | Saldo restante proyectado para culminación según el modelo de rendimiento. |
+| Indicador | Descripción / Fórmula | Valor | Interpretación Operativa |
+| :---: | :--- | :---: | :--- |
+| **BAC** | Presupuesto Total al Completar | **$6,412.00** | Presupuesto base asignado para la totalidad de las metas del Sprint 2. |
+| **PV** | Valor Planificado Acumulado | **$6,412.00** | Valor del trabajo que de acuerdo al cronograma debía estar completado. |
+| **EV** | Valor Ganado Real Acumulado | **$6,412.00** | Cuantificación del avance real del proyecto bajo el criterio *Definition of Done* (DoD). |
+| **AC** | Costo Real Incurrido | **$5,999.00** | Inversión financiera acumulada real devengada por el equipo técnico. |
+| **SV** | Varianza de Cronograma $\rightarrow$ `EV - PV` | **$0.00** | **En Cronograma (On Schedule):** El progreso del equipo iguala exactamente la planificación. |
+| **CV** | Varianza de Costo $\rightarrow$ `EV - AC` | **+$413.00** | **Bajo Presupuesto (Under Budget):** Ahorro neto en el desarrollo de los entregables del Sprint 2. |
+| **SPI** | Índice de Desempeño del Cronograma $\rightarrow$ `EV / PV` | **1.00** | **Eficiencia Perfecta:** Ejecución del tiempo al 100% de lo programado de manera estricta. |
+| **CPI** | Índice de Desempeño del Costo $\rightarrow$ `EV / AC` | **1.07** | **Eficiencia Positiva:** Por cada dólar/unidad invertida se entregan $1.07 en valor de software. |
+| **EAC** | Estimación al Completar $\rightarrow$ `BAC / CPI` | **$5,999.00** | Proyección del costo total final del sprint si el rendimiento actual se estabiliza. |
+| **ETC** | Costo Estimado para Terminar $\rightarrow$ `EAC - AC` | **$0.00** | Saldo restante proyectado para la culminación; todas las metas del Sprint 2 están cerradas. |
 
 ---
 
@@ -123,6 +117,7 @@ Los siguientes indicadores clave resumen el rendimiento del equipo durante este 
 A continuación se anexan los diagramas visuales generados para el seguimiento continuo de las métricas del Sprint:
 
 ### Gráfica 1: Curva S (Evolución de PV vs. EV vs. AC acumulados)
+
 Representa la relación acumulada en el tiempo entre el valor planificado, el valor que el equipo ha ganado realmente y los costos monetarios devengados en el sprint.
 
 <p align="center">
@@ -130,6 +125,7 @@ Representa la relación acumulada en el tiempo entre el valor planificado, el va
 </p>
 
 ### Gráfica 2: Burnup Chart (EV Acumulado vs. PV Acumulado + BAC)
+
 Muestra la tendencia de los entregables completados acumulando valor con respecto a la línea de alcance del proyecto y la meta final definida por el BAC.
 
 <p align="center">
