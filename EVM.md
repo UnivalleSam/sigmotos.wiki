@@ -54,14 +54,14 @@ A continuación, se presentan los diagramas visuales de seguimiento continuo gen
 Muestra la trayectoria acumulada de los costos planificados, el valor real ganado por el software completado y los recursos devengados. La brecha creciente entre el AC y el EV visibiliza el sobrecosto del equipo, mientras que la distancia respecto al PV evidencia el desfase temporal en las entregas.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/32a5fb8b-1d7a-4ff7-b462-2845d945ec43" alt="Gráfica Curva S - Sprint 1" width="85%" />
+  <img src= "https://github.com/user-attachments/assets/54a124ff-fec2-4fb5-8645-44417d211e92" alt="Gráfica Curva S - Sprint 1" width="85%" />
 </p>
 
 ### Gráfica 2: Burnup Chart (EV Acumulado vs. PV Acumulado + BAC)
 Ilustra la velocidad de entrega del equipo aproximándose hacia el techo del alcance técnico determinado por la meta fija del BAC ($5,920.00). La separación de las líneas muestra las historias que se mantuvieron en estado de progreso ("EP") bajo el criterio estricto de ganancia.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9bd2cd91-deed-45a3-b371-c1144b605e86" alt="Gráfica Burnup Chart - Sprint 1" width="85%" />
+  <img src="https://github.com/user-attachments/assets/bf61b10a-6cb4-4951-8164-ba523eea8f52" alt="Gráfica Burnup Chart - Sprint 1" width="85%" />
 </p>
 
 ---
