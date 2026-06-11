@@ -82,32 +82,27 @@ A continuación se presenta el desglose de los entregables desarrollados durante
 | **1.0** | Creacion Login - SignUp | Joseph David Herrera Libreros | H | 640.00 | 640.00 | 640.00 | 600.00 |
 | **2.0** | Consultar estado de mantenimiento de la motocicleta | Joseph David Herrera Libreros | H | 320.00 | 320.00 | 320.00 | 288.00 |
 | **3.0** | Registrar el ingreso de una motocicleta al taller | Juan David Cuellar López | H | 810.00 | 810.00 | 810.00 | 720.00 |
-| **4.0** | Registrar motocicletas asociadas a clientes | Samuel Escobar Rivera | H | 544.00 | 544.00 | 544.00 | 476.00 |
-| **5.0** | Creacion pagina principal | César David Peñaranda Melo | H | 368.00 | 368.00 | 368.00 | 345.00 |
-| **6.0** | Generar Reportes de Desempeño Mecánico | Jhonatan Andrés Diosa Garzón | H | 720.00 | 720.00 | 720.00 | 680.00 |
-| **7.0** | Gestión del Inventario de Repuestos | Andres Felipe Restrepo | H | 500.00 | 500.00 | 500.00 | 490.00 |
-| **8.0** | Integración de Pasarela de Pagos Temprana | Joseph David Herrera Libreros | H | 950.00 | 950.00 | 950.00 | 910.00 |
-| **9.0** | Alertas Automatizadas de Mantenimiento | Samuel Escobar Rivera | H | 430.00 | 430.00 | 430.00 | 415.00 |
-| **10.0** | Módulo de Asignación de Citas y Mecánicos | Juan David Cuellar López | H | 620.00 | 620.00 | 620.00 | 580.00 |
-| **11.0** | Pruebas Unitarias y Despliegue CI/CD | César David Peñaranda Melo | H | 510.00 | 510.00 | 510.00 | 495.00 |
+| **4.0** | Definir la estructura base del proyecto | Joseph David Herrera Libreros | H | 520.00 | 520.00 | 520.00 | 468.00 |
+| **5.0** | Diseñar la estructura inicial de la base de datos | Joseph David Herrera Libreros | H | 600.00 | 600.00 | 600.00 | 540.00 |
+| **6.0** | Crear el script SQL inicial con datos base | Jhonatan Andrés Diosa Garzón | H | 300.00 | 300.00 | 300.00 | 240.00 |
 
 ---
 
-## 2. Resumen de Indicadores Globales (Métricas del Sprint 2)
+## 2. Resumen de Indicadores de Rendimiento (Métricas)
 
-El rendimiento global acumulado tras la consolidación de las celdas de control arroja las siguientes variables del Valor Ganado:
+Al cierre del análisis del Sprint 2, los indicadores globales de desempeño reflejan el siguiente estado financiero y operativo:
 
-| Indicador | Descripción / Fórmula | Valor | Interpretación Operativa |
+| Indicador | Definición / Fórmula | Valor | Interpretación |
 | :---: | :--- | :---: | :--- |
-| **BAC** | Presupuesto Total al Completar | **$6,412.00** | Presupuesto base asignado para la totalidad de las metas del Sprint 2. |
-| **PV** | Valor Planificado Acumulado | **$6,412.00** | Valor del trabajo que de acuerdo al cronograma debía estar completado. |
-| **EV** | Valor Ganado Real Acumulado | **$6,412.00** | Cuantificación del avance real del proyecto bajo el criterio *Definition of Done* (DoD). |
-| **AC** | Costo Real Incurrido | **$5,999.00** | Inversión financiera acumulada real devengada por el equipo técnico. |
-| **SV** | Varianza de Cronograma $\rightarrow$ `EV - PV` | **$0.00** | **En Cronograma (On Schedule):** El progreso del equipo iguala exactamente la planificación. |
-| **CV** | Varianza de Costo $\rightarrow$ `EV - AC` | **+$413.00** | **Bajo Presupuesto (Under Budget):** Ahorro neto en el desarrollo de los entregables del Sprint 2. |
-| **SPI** | Índice de Desempeño del Cronograma $\rightarrow$ `EV / PV` | **1.00** | **Eficiencia Perfecta:** Ejecución del tiempo al 100% de lo programado de manera estricta. |
-| **CPI** | Índice de Desempeño del Costo $\rightarrow$ `EV / AC` | **1.07** | **Eficiencia Positiva:** Por cada dólar/unidad invertida se entregan $1.07 en valor de software. |
-| **EAC** | Estimación al Completar $\rightarrow$ `BAC / CPI` | **$5,999.00** | Proyección del costo total final del sprint si el rendimiento actual se estabiliza. |
+| **BAC** | Presupuesto Total al Completar | **$4,920.00** | Presupuesto base total asignado para el alcance del sprint. |
+| **PV** | Valor Planificado al Corte | **$4,920.00** | El valor del trabajo que se tenía programado completar a la fecha. |
+| **EV** | Valor Ganado Real | **$4,920.00** | Valor del trabajo real efectivamente completado (100% de la meta física). |
+| **AC** | Costo Real Incurrido | **$4,192.00** | Costo monetario real devengado por las horas reportadas por el equipo. |
+| **SV** | Varianza de Cronograma $\rightarrow$ `EV - PV` | **$0.00** | **En Cronograma:** No existe retraso en los entregables comprometidos. |
+| **CV** | Varianza de Costo $\rightarrow$ `EV - AC` | **+$728.00** | **Bajo Presupuesto:** Se logró un ahorro neto debido a la eficiencia en horas. |
+| **SPI** | Índice de Desempeño del Cronograma $\rightarrow$ `EV / PV` | **1.00** | **A tiempo (On-Track):** Progreso de ejecución al 100% según lo planeado. |
+| **CPI** | Índice de Desempeño de Costos $\rightarrow$ `EV / AC` | **1.17** | **Eficiencia de Costos:** Por cada dólar invertido se entregan $1.17 en valor de software. |
+| **EAC** | Estimación al Completar $\rightarrow$ `BAC / CPI` | **$4,192.00** | Proyección del costo total final del sprint considerando el ritmo actual. |
 | **ETC** | Costo Estimado para Terminar $\rightarrow$ `EAC - AC` | **$0.00** | Saldo restante proyectado para la culminación; todas las metas del Sprint 2 están cerradas. |
 
 ---
@@ -129,5 +124,5 @@ Representa la relación acumulada en el tiempo entre el valor planificado, el va
 Muestra la tendencia de los entregables completados acumulando valor con respecto a la línea de alcance del proyecto y la meta final definida por el BAC.
 
 <p align="center">
-  <<img src="https://github.com/user-attachments/assets/6f04ce8d-ad9f-4b99-bc8f-b0057ce80d58" alt="Gráfica Burnup - Sprint 2" width="85%" />
+  <img src="https://github.com/user-attachments/assets/111528d9-bf7d-4786-90e9-ff9e3b123456" alt="Gráfica Burnup Chart - Sprint 2" width="85%" />
 </p>
