@@ -121,7 +121,7 @@ A continuación se anexan los diagramas visuales generados para el seguimiento c
 Representa la relación acumulada en el tiempo entre el valor planificado, el valor que el equipo ha ganado realmente y los costos monetarios devengados en el sprint.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f9bb9cb5-f180-40e2-b616-470f021f008f" alt="Gráfica Curva S - Sprint 2" width="85%" />
+  <img src="https://github.com/user-attachments/assets/283bafc5-d4c1-4fa7-b75d-0b9717d07faa" alt="Gráfica Curva S - Sprint 2" width="85%" />
 </p>
 
 ### Gráfica 2: Burnup Chart (EV Acumulado vs. PV Acumulado + BAC)
@@ -129,5 +129,5 @@ Representa la relación acumulada en el tiempo entre el valor planificado, el va
 Muestra la tendencia de los entregables completados acumulando valor con respecto a la línea de alcance del proyecto y la meta final definida por el BAC.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/111528d9-7eef-44e5-9ef4-e2b8a1504269" alt="Gráfica Burnup - Sprint 2" width="85%" />
+  <<img src="https://github.com/user-attachments/assets/6f04ce8d-ad9f-4b99-bc8f-b0057ce80d58" alt="Gráfica Burnup - Sprint 2" width="85%" />
 </p>
