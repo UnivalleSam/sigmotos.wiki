@@ -69,13 +69,13 @@ Ilustra la velocidad de entrega del equipo aproximándose hacia el techo del alc
 
 # Control de Gestión del Valor Ganado (EVM) - Sprint 2
 
-Este informe presenta el estado del proyecto al cierre del **Sprint 1** utilizando la metodología **EVM** (*Earned Value Management*). El análisis consolida el avance físico, el cumplimiento del cronograma y la eficiencia de los costos con base en los entregables registrados en la WBS, aplicando la regla estricta de ganancia **0/100** para mitigar riesgos de sobreestimación.
+Este informe presenta el estado del proyecto al cierre del **Sprint 2** utilizando la metodología **EVM** (*Earned Value Management*). El análisis consolida el avance físico, el cumplimiento del cronograma y la eficiencia de los costos con base en los entregables registrados en la WBS, aplicando la regla estricta de ganancia **0/100** para mitigar riesgos de sobreestimación.
 
 ---
 
 ## 1. Tabla de Control de la WBS (EDT)
 
-A continuación se presenta el desglose de los entregables desarrollados durante el Sprint 1, detallando el presupuesto planificado (**BAC**), el valor planificado al corte (**PV**), el valor ganado real (**EV**) y el costo real incurrido (**AC**):
+A continuación se presenta el desglose de los entregables desarrollados durante el Sprint 2, detallando el presupuesto planificado (**BAC**), el valor planificado al corte (**PV**), el valor ganado real (**EV**) y el costo real incurrido (**AC**):
 
 | ID | Entregable / Historia de Usuario | Responsable | Estado | BAC ($) | PV ($) | EV ($) | AC ($) |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -105,20 +105,20 @@ Los siguientes indicadores clave resumen el rendimiento consolidado del equipo a
 
 | Indicador | Descripción / Fórmula | Valor | Interpretación del Estado |
 | :--- | :--- | :---: | :--- |
-| **BAC Total** | Presupuesto Total Planificado (*Budget At Completion*) | **$9,254.00** | Presupuesto base total asignado para la totalidad del Sprint 1. |
+| **BAC Total** | Presupuesto Total Planificado (*Budget At Completion*) | **$9,254.00** | Presupuesto base total asignado para la totalidad del Sprint 2. |
 | **PV Total** | Valor Planeado acumulado (*Planned Value*) al corte | **$9,254.00** | Meta de trabajo que debió haberse completado según el cronograma. |
 | **EV Total** | Valor Ganado total acumulado (*Earned Value*) | **$7,486.00** | Valor real de las historias de usuario entregadas y terminadas al 100%. |
 | **AC Total** | Costo Real total incurrido (*Actual Cost*) | **$7,586.00** | Inversión financiera real en horas/esfuerzo del equipo de desarrollo. |
-| **SV** | Varianza de Cronograma ($) $\rightarrow$ `EV - PV` | **-$1,768.00** | **Atraso temporal:** Equivalente al valor presupuestado de las historias no concluidas. |
+| **SV** | Varianza de Cronograma ($) $\rightarrow$ `EV - PV` | **-$1,768.00** | **Atraso temporal:** Equivalente al valor presupuestado de las historias no concluidas al cierre del Sprint 2. |
 | **CV** | Varianza de Costo ($) $\rightarrow$ `EV - AC` | **-$100.00** | **Desviación menor:** Sobrecosto mínimo controlado en la ejecución del sprint. |
-| **SPI** | Índice de Rendimiento del Cronograma $\rightarrow$ `EV / PV` | **0.81** | **Atraso (< 1.0):** El equipo avanzó a un ritmo del 81% de lo planeado originalmente. |
+| **SPI** | Índice de Rendimiento del Cronograma $\rightarrow$ `EV / PV` | **0.81** | **Atraso (< 1.0):** El equipo avanzó a un ritmo del 81% de lo planeado originalmente en este sprint. |
 | **CPI** | Índice de Rendimiento del Costo $\rightarrow$ `EV / AC` | **0.99** | **Excelente Eficiencia (~ 1.0):** Por cada dólar invertido, se obtuvo $0.99 de valor de software. |
-| **EAC** | Estimación al Completar $\rightarrow$ `BAC / CPI` | **$11,439.56** | Proyección del costo final estimado si se mantiene la tendencia actual. |
-| **ETC** | Costo Estimado para Terminar $\rightarrow$ `EAC - AC` | **$3,853.56** | Presupuesto restante estimado para completar el alcance del Sprint. |
+| **EAC** | Estimación al Completar $\rightarrow$ `BAC / CPI` | **$11,439.56** | Proyección del costo final estimado si se mantiene la tendencia actual de rendimiento. |
+| **ETC** | Costo Estimado para Terminar $\rightarrow$ `EAC - AC` | **$3,853.56** | Presupuesto restante estimado para completar el alcance pendiente del Sprint 2. |
 
 ---
 
-## 3. Gráficas de Control dressed y Tendencia del Sprint 2
+## 3. Gráficas de Control y Tendencia del Sprint 2
 
 A continuación, se presentan los diagramas visuales de seguimiento continuo generados a partir de los datos de control consolidados del proyecto:
 
@@ -126,12 +126,12 @@ A continuación, se presentan los diagramas visuales de seguimiento continuo gen
 Muestra la trayectoria acumulada de los costos planificados, el valor real ganado por el software completado y los recursos devengados. Nota la cercanía entre la curva del AC y la del EV, reflejando la alta eficiencia en costo (CPI=0.99), mientras la brecha con el PV expone el atraso técnico.
 
 <p align="center">
-  <img width="1222" height="628" alt="Gráfica Curva S - Sprint 1" src="https://github.com/user-attachments/assets/32a5fb8b-1d7a-4ff7-b462-2845d945ec43" />
+  <img src="https://github.com/user-attachments/assets/32a5fb8b-1d7a-4ff7-b462-2845d945ec43" alt="Gráfica Curva S - Sprint 2" width="85%" />
 </p>
 
 ### Gráfica 2: Burnup Chart (EV Acumulado vs. PV Acumulado + BAC)
 Ilustra la velocidad de entrega del equipo aproximándose hacia el techo del alcance técnico determinado por la meta fija del BAC ($9,254.00). La meseta final en el EV visibiliza las Historias 12, 14, 15 y 16 que quedaron en progreso.
 
 <p align="center">
-  <img width="1222" height="1054" alt="Gráfica Burnup Chart - Sprint 1" src="https://github.com/user-attachments/assets/9bd2cd91-deed-45a3-b371-c1144b605e86" />
+  <img src="https://github.com/user-attachments/assets/9bd2cd91-deed-45a3-b371-c1144b605e86" alt="Gráfica Burnup Chart - Sprint 2" width="85%" />
 </p>
